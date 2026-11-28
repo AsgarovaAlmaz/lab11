@@ -1,0 +1,14 @@
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\bin\Debug\net8.0\EventManagementConsole.exe
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\bin\Debug\net8.0\EventManagementConsole.deps.json
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\bin\Debug\net8.0\EventManagementConsole.runtimeconfig.json
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\bin\Debug\net8.0\EventManagementConsole.dll
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\bin\Debug\net8.0\EventManagementConsole.pdb
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\EventManagementConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\EventManagementConsole.AssemblyInfoInputs.cache
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\EventManagementConsole.AssemblyInfo.cs
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\EventManagementConsole.csproj.CoreCompileInputs.cache
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\EventManagementConsole.dll
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\refint\EventManagementConsole.dll
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\EventManagementConsole.pdb
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\EventManagementConsole.genruntimeconfig.cache
+C:\Users\Student\Downloads\EventManagementConsole\EventManagementConsole\obj\Debug\net8.0\ref\EventManagementConsole.dll

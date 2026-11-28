@@ -1,0 +1,2 @@
+﻿2026-11-28 09:44 | Add Event | Error: Event date is invalid (use dd.MM.yyyy)
+2026-11-28 09:46 | Add Event | Error: Event date is invalid (use dd.MM.yyyy)
